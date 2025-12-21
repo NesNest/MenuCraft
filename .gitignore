@@ -1,0 +1,24 @@
+# Logs
+MenuCraft-fronted/logs
+MenuCraft-fronted/*.log
+MenuCraft-fronted/npm-debug.log*
+MenuCraft-fronted/yarn-debug.log*
+MenuCraft-fronted/yarn-error.log*
+MenuCraft-fronted/pnpm-debug.log*
+MenuCraft-fronted/lerna-debug.log*
+MenuCraft-fronted/node_modules
+MenuCraft-fronted/dist
+MenuCraft-fronted/dist-ssr
+MenuCraft-fronted/*.local
+
+# Editor directories and files
+MenuCraft-fronted/.vscode/*
+MenuCraft-fronted/!.vscode/extensions.json
+MenuCraft-fronted/.idea
+MenuCraft-fronted/.DS_Store
+MenuCraft-fronted/*.suo
+MenuCraft-fronted/*.ntvs*
+MenuCraft-fronted/*.njsproj
+MenuCraft-fronted/*.sln
+MenuCraft-fronted/*.sw?
+MenuCraft-fronted/.vite/
