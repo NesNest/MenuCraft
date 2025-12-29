@@ -18,7 +18,13 @@ MenuCraft-fronted/.idea
 MenuCraft-fronted/.DS_Store
 MenuCraft-fronted/*.suo
 MenuCraft-fronted/*.ntvs*
-MenuCraft-fronted/*.njsproj
-MenuCraft-fronted/*.sln
-MenuCraft-fronted/*.sw?
-MenuCraft-fronted/.vite/
+MenuCraft-frontend/*.njsproj
+MenuCraft-frontend/*.sln
+MenuCraft-frontend/*.sw?
+MenuCraft-frontend/.vite/
+
+# Python virtual environment
+MenuCraft-backend/venv/
+
+# Python cache files
+MenuCraft-backend/app/__pycache__/
